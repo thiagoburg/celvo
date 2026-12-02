@@ -88,21 +88,6 @@ Validated from a clean Ubuntu installation.
 
 ---
 
-# Future systems
-
-Planned validation includes:
-
-- Debian
-- Linux Mint
-- Pop!_OS
-- Arch Linux
-- openSUSE
-- EndeavourOS
-- elementary OS
-- Zorin OS
-
----
-
 # Features
 
 - Local audio recording
@@ -121,37 +106,6 @@ It does not summarize, rewrite, or interpret conversations.
 
 ---
 
-# Privacy
-
-Everything runs locally.
-
-Your audio is:
-
-- recorded locally
-- processed locally
-- transcribed locally
-
-Nothing is uploaded to external servers.
-
-No internet connection is required after installation.
-
-Internet access is only required during the initial installation to download dependencies and the transcription model.
-
----
-
-# How it works
-
-Celvo follows a simple workflow:
-
-1. Record audio.
-2. Save the recording locally.
-3. Process the recording with `whisper.cpp`.
-4. Generate a text transcription.
-
-Everything happens on your own computer.
-
----
-
 # Requirements
 
 Celvo requires:
@@ -165,45 +119,6 @@ All required packages are installed automatically.
 
 ---
 
-# Technology
-
-Celvo is built with:
-
-- Python
-- `whisper.cpp`
-- Whisper Large-v3
-- sounddevice
-- numpy
-- scipy
-- requests
-- ffmpeg
-
----
-
-# Architecture
-
-Celvo follows a simple local-first architecture:
-
-```text
-Microphone/System Audio
-        │
-        ▼
-Audio Recorder
-        │
-        ▼
-Local WAV file
-        │
-        ▼
-whisper.cpp
-        │
-        ▼
-Text transcription
-```
-
-Everything runs entirely on your own machine.
-
----
-
 # Project structure
 
 ```text
@@ -214,7 +129,6 @@ celvo/
 ├── .github/
 ├── install.sh
 ├── setup.sh
-├── requirements.txt
 ├── pyproject.toml
 ├── README.md
 ├── CHANGELOG.md
@@ -222,22 +136,6 @@ celvo/
 ├── CODE_OF_CONDUCT.md
 └── LICENSE
 ```
-
----
-
-# Roadmap
-
-Upcoming improvements:
-
-- Debian validation
-- Linux Mint validation
-- Pop!_OS validation
-- Arch Linux validation
-- openSUSE validation
-- Better documentation
-- More automated testing
-- Performance improvements
-- Stable v1.x releases
 
 ---
 

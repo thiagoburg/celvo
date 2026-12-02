@@ -105,7 +105,6 @@ if [ ! -d "$VENV_DIR" ]; then
 fi
 
 run "$VENV_DIR/bin/python" -m pip install --upgrade pip
-run "$VENV_DIR/bin/pip" install -r "$PROJECT_DIR/requirements.txt"
 run "$VENV_DIR/bin/pip" install .
 
 WHISPER_DIR="$PROJECT_DIR/whisper.cpp"
